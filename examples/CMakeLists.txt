@@ -22,6 +22,7 @@ macro(add_example_cpp appl_name)
 endmacro()
 
 add_example(pa_devs)
+add_example(pa_devs_formats)
 add_example(pa_fuzz)
 if(PA_USE_ASIO AND WIN32)
   add_example(paex_mono_asio_channel_select)
